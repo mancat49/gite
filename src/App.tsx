@@ -100,7 +100,7 @@ function App() {
             alt="Gîte Le Trait d'Union - Location vacances au cœur des Mauges, Maine-et-Loire"
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-black/60"></div>
+          <div className="absolute inset-0 bg-linear-to-b from-black/45 via-black/65 to-black/55"></div>
         </div>
         <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
           <div className="mb-6 inline-flex items-center bg-white/20 backdrop-blur-sm rounded-full px-4 py-2 text-white/90 text-sm">
@@ -110,10 +110,10 @@ function App() {
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-serif font-bold text-white mb-6 leading-tight">
             Gîte Le Trait d'Union
           </h1>
-          <p className="text-xl md:text-2xl text-white/90 mb-4 font-light">
+          <p className="text-xl md:text-2xl text-white mb-4 font-semibold">
             Votre cocon au cœur de la nature, dans les Mauges
           </p>
-          <p className="text-lg text-white/80 mb-10 max-w-2xl mx-auto">
+          <p className="text-base sm:text-lg text-white mb-10 max-w-2xl mx-auto font-medium leading-relaxed">
             Gîte de charme pour 12 personnes à Montrevault-sur-Èvre (49) • 4 chambres • À 30 min du Puy du Fou
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -244,7 +244,7 @@ function App() {
               { icon: '📶', title: 'WiFi gratuit', desc: 'Accessible dans chaque espace du gîte' },
               { icon: '🧹', title: 'Ménage inclus', desc: 'Le ménage est compris dans la prestation' },
               { icon: '🛏️', title: 'Lits faits', desc: 'Les lits sont faits pour votre arrivée' },
-              { icon: '🍳', title: 'Cuisine équipée', desc: 'Tout est à disposition pour cuisiner' },
+              { icon: '🍽️', title: 'Cuisine équipée', desc: 'Tout est à disposition pour cuisiner' },
               { icon: '🛁', title: 'Linge de toilette', desc: 'Draps de douche et de bain fournis' },
               { icon: '🎮', title: 'Salle de jeux', desc: 'Jeux pour petits et grands' },
               { icon: '🌿', title: 'Cadre nature', desc: 'Environnement calme et paisible' },
@@ -317,44 +317,39 @@ function App() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <span className="text-emerald-700 font-medium text-sm uppercase tracking-wider">Aux alentours</span>
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-serif font-bold text-gray-900 mt-3 mb-4">
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-serif font-bold text-gray-900 mt-3">
               Activités à proximité
             </h2>
-            <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              Idéalement situé pour découvrir les trésors du Maine-et-Loire et des Pays de la Loire.
-            </p>
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
-              { icon: '🎭', title: 'Le Puy du Fou', desc: 'Le plus grand parc du monde avec son univers traditionnel', distance: '30 min', highlight: true, url: 'https://www.puydufou.com/france/fr' },
-              { icon: '🚴', title: 'La Loire à Vélo', desc: 'Balade le long de la Loire à vélo ou à pied', distance: '20 min', url: 'https://www.loireavelo.fr/' },
-              { icon: '🦘', title: 'Jardin des Kangourous', desc: 'Le plus grand groupe de marsupiaux de France en liberté', distance: '40 min', url: 'https://www.lejardindeskangourous.com/' },
-              { icon: '🦁', title: 'Bioparc de Doué-la-Fontaine', desc: 'Parc zoologique idéal pour une visite en famille', distance: '60 min', url: 'https://www.bioparc-zoo.fr/' },
-              { icon: '🌺', title: 'Jardin Camifolia', desc: 'Jardin botanique parfait pour une sortie en famille', distance: '30 min', url: 'https://www.jardin-camifolia.com/' },
-              { icon: '🏺', title: 'Maison du Potier', desc: 'Patrimoine local avec ateliers et visites', distance: '20 min', url: 'https://www.maisondupotier.net/' },
-              { icon: '👞', title: 'Musée de la Chaussure', desc: "L'histoire de la fabrication artisanale des chaussures", distance: '15 min', url: 'https://www.museechaussure.fr/' },
-              { icon: '🏠', title: 'Habitats troglodytes', desc: 'Découverte des maisons troglodytes de la région', distance: '60 min', url: 'https://www.saumur-valdeloire.com/' },
-              { icon: '🎵', title: 'Festivals', desc: 'Hellfest (30 min), Poupet (35 min), Z\'Eclectique (30 min)', distance: '30 min', url: 'https://www.hellfest.fr/' },
-              { icon: '🏰', title: 'Clisson', desc: 'Centre historique et jardin de la Garenne Lemot', distance: '30 min', url: 'https://www.domaine-garenne-lemot.fr/' },
-              { icon: '🏛️', title: 'Angers', desc: 'Château, galerie de l\'Apocalypse, Terra Botanica...', distance: '60 min', url: 'https://www.chateau-angers.fr/' },
-              { icon: '🥾', title: 'Randonnées', desc: 'Nombreux sentiers dans les Mauges, au bord de l\'Evre', distance: 'Sur place', url: 'https://www.anjou-tourisme.com/' },
+              { icon: '🎭', title: 'Le Puy du Fou', distance: '30 min', highlight: true, url: 'https://www.puydufou.com/france/fr' },
+              { icon: '🚴', title: 'La Loire à Vélo', distance: '20 min', url: 'https://www.loireavelo.fr/' },
+              { icon: '🦘', title: 'Jardin des Kangourous', distance: '40 min', url: 'https://www.lejardindeskangourous.com/' },
+              { icon: '🦁', title: 'Bioparc de Doué-la-Fontaine', distance: '60 min', url: 'https://www.bioparc-zoo.fr/' },
+              { icon: '🌺', title: 'Jardin Camifolia', distance: '30 min', url: 'https://www.jardin-camifolia.com/' },
+              { icon: '🏺', title: 'Maison du Potier', distance: '20 min', url: 'https://www.maisondupotier.net/' },
+              { icon: '👞', title: 'Musée de la Chaussure', distance: '15 min', url: 'https://www.museechaussure.fr/' },
+              { icon: '🏠', title: 'Habitats troglodytes', distance: '60 min', url: 'https://www.saumur-valdeloire.com/' },
+              { icon: '🎵', title: 'Festivals', distance: '30 min', url: 'https://www.hellfest.fr/' },
+              { icon: '🏰', title: 'Clisson', distance: '30 min', url: 'https://www.domaine-garenne-lemot.fr/' },
+              { icon: '🏛️', title: 'Angers', distance: '60 min', url: 'https://www.chateau-angers.fr/' },
+              { icon: '🥾', title: 'Randonnées', distance: 'Sur place', url: 'https://www.anjou-tourisme.com/' },
             ].map((item, i) => (
-              <a key={i} href={item.url} target="_blank" rel="noopener noreferrer" className={`block p-6 rounded-2xl border transition-all duration-300 hover:shadow-lg hover:-translate-y-1 ${item.highlight ? 'bg-emerald-50 border-emerald-200' : 'bg-white border-stone-200'}`}>
+              <a key={i} href={item.url} target="_blank" rel="noopener noreferrer" className={`block p-6 rounded-2xl border transition-all duration-300 hover:shadow-lg hover:-translate-y-1 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-700 ${item.highlight ? 'bg-emerald-50 border-emerald-200' : 'bg-white border-stone-200'}`}>
                 <div className="flex items-start justify-between mb-3">
-                  <span className="text-3xl">{item.icon}</span>
+                  <span className="text-3xl" aria-hidden="true">{item.icon}</span>
                   <span className={`text-xs font-bold px-3 py-1 rounded-full ${item.highlight ? 'bg-emerald-700 text-white' : 'bg-stone-100 text-stone-600'}`}>
                     {item.distance}
                   </span>
                 </div>
-                <h3 className="font-bold text-gray-900 mb-2">{item.title}</h3>
-                <p className="text-sm text-gray-600 mb-3">{item.desc}</p>
-                <span className="inline-flex items-center text-xs font-medium text-emerald-700">
-                  Voir le site
-                  <svg className="w-3 h-3 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <div className="flex items-center justify-between gap-3">
+                  <h3 className="font-bold text-gray-900">{item.title}</h3>
+                  <svg className="w-4 h-4 shrink-0 text-emerald-700" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
                   </svg>
-                </span>
+                </div>
               </a>
             ))}
           </div>
