@@ -1,0 +1,30 @@
+node_modules/
+.next/
+dist/
+build/
+*.log
+
+# Local configuration, credentials and backups
+.env
+.env.*
+!.env.example
+*.local
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+service-account*.json
+secrets/
+*.sql
+*.sqlite*
+*.db
+*.bak
+*.tar.gz
+*.zip
+.netlify/
+
+# Unused local copies
+/App.tsx
+/index.css
